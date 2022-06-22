@@ -1,5 +1,6 @@
 # Goals:
   A structured, specific set of goals and our criteria for evaluating their completion. 
+
   Presentation: [Here](https://docs.google.com/presentation/d/1ZlBnaRJ-nWDr-sfna2OxrQDN6hxjW29mAJe7crUKSRg/edit?usp=sharing)!
 
 ## Bare Minimum (MVP):
