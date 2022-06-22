@@ -12,7 +12,7 @@ As of now, the lending procedure involves obtaining as much information about th
 ### Solution
 BetterFi hopes to develop a metric based on prior lending data to enhance and evaluate the lending policy. The approach is to quantify the measure of reliability in hopes of minimizing the delinquency rate by predicting whether or not a customer would repay their loans. As a result, a machine learning model will be produced to generate a loan repayment score using data obtained from clients and prospective clients.
 
-### What Does a Successful Project Look Like?
+### Outcome
 If DataLab's study is successful, BetterFi will be able to use the machine learning model to produce more accurate loan repayment predictions, as well as lend to more people to help them escape predatory lending. 
 
 Presentation: [Here](https://www.canva.com/design/DAFDsmBvcvM/5t-akbXkZLBiJkOmKQMOrw/view?utm_content=DAFDsmBvcvM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)!
