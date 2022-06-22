@@ -1,3 +1,5 @@
+Presentation: [Here](https://www.canva.com/design/DAFDsmBvcvM/5t-akbXkZLBiJkOmKQMOrw/view?utm_content=DAFDsmBvcvM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)!
+
 ### Scope
 The United States Department of Justice loosely defines predatory lending as “the fraudulent, deceptive, and unfair tactics some people use to dupe us into loans that we can't afford.” Most of these strategies focus on people from lower socioeconomic communities who are already vulnerable to financial hardships or have poor credit.
 
@@ -15,6 +17,5 @@ BetterFi hopes to develop a metric based on prior lending data to enhance and ev
 ### Outcome
 If DataLab's study is successful, BetterFi will be able to use the machine learning model to produce more accurate loan repayment predictions, as well as lend to more people to help them escape predatory lending. 
 
-Presentation: [Here](https://www.canva.com/design/DAFDsmBvcvM/5t-akbXkZLBiJkOmKQMOrw/view?utm_content=DAFDsmBvcvM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)!
 
 
