@@ -2,7 +2,7 @@
   A structured, specific set of goals and our criteria for evaluating their completion. 
 
 ## Bare Minimum (MVP):
-  - Building a predictive model that will take in client data and return a score indicating the likelihood of a client repaying their loan.
+  - Building a predictive model that takes in client data and returns the likelihood of a client repaying their loan.
   - Improving the model to continuously take in new clients while reducing the amount of time needed to make decisions. 
   - Creating data quality guidelines to standardize the data being inputted into the model.
   - Finding additional variables to incorporate into the application.
