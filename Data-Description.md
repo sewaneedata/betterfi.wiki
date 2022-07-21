@@ -5,7 +5,7 @@ This page summarizes our anonymized, historical data provided by BetterFi for an
  - External data was collected to create an interactive map
  - Historical data collected from previous loan approval decisions
  
-**Summary of BetterFi's Datasets**
+# Summary of BetterFi's Datasets
 
 `Client Information`
  - Dataset collected from 85 clients
@@ -18,5 +18,5 @@ This page summarizes our anonymized, historical data provided by BetterFi for an
 `Transaction Information`
  - Broken down by each client and includes the total disbursement amount and every transaction made towards the loan
 
-**Summary of External Datasets**
- - To create the educational map, a dataset including the location of predatory lenders and regional geographic data was used. Data from the U.S. Census Bureau and the Housing of Urban Development Department was also utilized to obtain ranges of income levels per county.  
+# Summary of External Datasets
+ To create the educational map, a dataset including the location of predatory lenders and regional geographic data was used. Data from the U.S. Census Bureau and the Housing of Urban Development Department was also utilized to obtain ranges of income levels per county.  
