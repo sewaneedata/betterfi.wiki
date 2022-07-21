@@ -15,5 +15,4 @@ This page summarizes our anonymized, historical data provided by BetterFi for an
  - Broken down by each client and includes information regarding a loan’s purpose, the amount approved, the interest rate, and the current applicant's status (either paid in full or defaulted on the loan)
 
 `Transaction Information`
- - Broken down by each client and includes the total disbursement amount and every transaction made towards the loan including principle and interest
-
+ - Broken down by each client and includes the total disbursement amount and every transaction made towards the loan
