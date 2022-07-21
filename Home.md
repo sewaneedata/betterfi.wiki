@@ -3,3 +3,8 @@ Predatory payday, title, and flex loans are a growing affliction in low-income c
 
 # Final Product 
 Here is the link to our final presentation: [Here](https://docs.google.com/presentation/d/1Lobkld79V0N_xdTv8BBA4SiCIR1ORGOMAGeLc_mKAkI/edit?usp=sharing)
+
+# Project Contributors: 
+ - Tilina Alzaben 
+ - Hamza Zia 
+ - Elizabeth Morris 
