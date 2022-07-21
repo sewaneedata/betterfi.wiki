@@ -8,7 +8,7 @@ This page summarizes our anonymized, historical data provided by BetterFi for an
 
 `Client Information`
  - Dataset collected from 85 clients
- - Includes information such as a client's income amount, ethnicity, sex, age, employer, area code, street city, zip code, county, etc.
+ - Includes information such as a client's income amount, ethnicity, age, employer, area code, zip code, county, etc.
 
 `Loan Information`
  - Dataset regarding 197 loans given out between 2018 to 2022
